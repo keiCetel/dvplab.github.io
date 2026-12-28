@@ -38,12 +38,6 @@ Studies take place in lab-based and mobile 'real-world' environments.
 
 [publications](https://scholar.google.com/citations?user=hTkSbg8AAAAJ&hl=en>publications) // [website](https://keitelscience.com) // [github](https://github.com/keiCetel) // [OSF](https://osf.io/hktsc/) // [Bluesky](https://bsky.app/profile/ckeitelsci.bsky.social)
 
-### Emily Cunningham
-
-<img src = "https://raw.githubusercontent.com/keiCetel/dvplab.github.io/master/images/ec_profile_pic.jpg" width = "120">
-
-**she/her** PhD student (University of Stirling), funded by [SGSSS](https://www.sgsss.ac.uk/) - project "REALapse" which investigates lapses in attention in laboratory and real-life settings using mobile neurophysiological techniques
-
 ### Martina Kopčanová
 
 <img src = "https://raw.githubusercontent.com/keiCetel/dvplab.github.io/master/images/mk_profile_pic.jpg" width = "150">
@@ -60,9 +54,15 @@ Studies take place in lab-based and mobile 'real-world' environments.
 ### Sanna Fraser
 <img src = "" width = "150">
 
-PhD student
+**she/her** PhD student - project "Facilitating Early Diagnosis of Neurodegenerative Diseases Through Normative Modelling of Healthy Brain States". Early detection and diagnostic biomarkers of Alzheimer's Disease, Fronto-temporal dementia and other pathologies.
 
 ## Lab Alumni
+
+### Emily Cunningham
+
+<img src = "https://raw.githubusercontent.com/keiCetel/dvplab.github.io/master/images/ec_profile_pic.jpg" width = "120">
+
+**she/her** PhD project, completed in Dec 2026 (University of Stirling), funded by [SGSSS](https://www.sgsss.ac.uk/) - project "REALapse" which investigates lapses in attention in laboratory and real-life settings using mobile neurophysiological techniques.
 
 ### Rosyl Somai
 
